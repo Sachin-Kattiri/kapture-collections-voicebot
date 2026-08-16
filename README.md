@@ -114,7 +114,7 @@ Check `http://localhost:3000/logs` (or your ngrok URL + `/logs`) at any time to 
 
 ## Future Enhancements
 
-multi-language expansion, sentiment analysis, real CRM integration, live compliance dashboard
+See the HLD document for the full list (multi-language expansion, sentiment analysis, real CRM integration, live compliance dashboard).
 
 ---
 
