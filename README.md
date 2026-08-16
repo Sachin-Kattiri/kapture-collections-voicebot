@@ -6,7 +6,7 @@ An outbound Voice AI collections agent built on [Vapi.ai](https://vapi.ai), usin
 
 ## Demo
 
-**Video:** _[add your Loom/OBS link here]_
+**Video:** (https://drive.google.com/file/d/1pOpATbcpOWJoo_vymjRYpCFRvkAlPhis/view?usp=sharing)
 
 ---
 
@@ -114,12 +114,8 @@ Check `http://localhost:3000/logs` (or your ngrok URL + `/logs`) at any time to 
 
 ## Future Enhancements
 
-See the HLD document for the full list (multi-language expansion, sentiment analysis, real CRM integration, live compliance dashboard).
+multi-language expansion, sentiment analysis, real CRM integration, live compliance dashboard
 
 ---
 
-## Documentation
 
-- [Full HLD Document (Word)](docs/Kapture_Maya_HLD_Document.docx) — architecture diagrams, state machine, compliance rules, observability metrics.
-- [Full HLD Document (Markdown)](docs/HLD_Document.md)
-- [Detailed setup & demo walkthrough](docs/DETAILED_WALKTHROUGH.md)
